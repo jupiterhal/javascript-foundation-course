@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>js-functions-knowledge</title>
+  </head>
+  <body>
+    <script>
+      /*function sum(a, b) {
+        return a + b;
+      }
+      
+      const value = sum(1, 2);
+      console.log(value);
+      */
+      function greeting () {
+        return('Hello, World!');
+      }
+
+      console.log(greeting());
+
+
+      function multiply (number) {
+        return(number * 2);
+      }
+
+      console.log(multiply(8));
+
+
+      function nameGreeting (name) {
+        return(`Hello, ${name}!`);
+      }
+
+      const fullGreet = nameGreeting('Athaliah');
+      console.log(fullGreet);
+
+
+      function square (number) {
+        return(number ** 2);
+      }
+
+      console.log(square(8)); 
+
+
+      function threeNumbers (a, b, c) {
+        return(a + b + c);
+      }
+
+      console.log(threeNumbers(1,2,3));
+
+
+      function isEven (number) {
+        if (number % 2 === 0) {
+          return('Even');
+        } else {
+          return('Odd');
+        }
+      }
+
+      console.log(isEven(3));
+      console.log(isEven(4));
+
+
+      function biggerNumber (num1, num2) {
+        if (num1 > num2) {
+          return(num1);
+        } else {
+          return(num2);
+        }
+      }
+
+      console.log(biggerNumber(8,4));
+      console.log(biggerNumber(2,3));
+
+
+      function wordRepeat(word, number) {
+        return (word + " ").repeat(number).trim();
+      }
+      
+      console.log(wordRepeat('Hi', 3));
+
+
+      function simpleCalculator (num1, num2, operator) {
+        if (operator === '+') {
+            return(num1 + num2);
+        } else if (operator == '-') {
+            return(num1 - num2);
+        } else if (operator === '*') {
+            return (num1 * num2);
+        } else {
+            return(num1 / num2);
+        }
+      }
+
+      console.log(simpleCalculator(1,2,'+'));
+      console.log(simpleCalculator(4,3,'-'));
+      console.log(simpleCalculator(5,6,'*'));
+      console.log(simpleCalculator(6,3,'/'));
+
+
+      function greet (name) {
+        console.log(`Hello ${name}`);
+      }
+
+      greet('Kurt')
+
+
+      function greet (name = 'there') {
+        console.log(`Hello ${name}`);
+      }
+
+      greet()
+
+
+      function convertToFahrenheit (celsius) {
+        const fahrenheit = (celsius * 9 / 5) + 32;
+        return fahrenheit;
+      }
+      console.log(convertToFahrenheit(25));
+
+
+      function converttoCelsius (fahrenheit) {
+        const celsius = (fahrenheit - 32) * 5/9
+        return celsius;
+      }
+      console.log(converttoCelsius(86));
+
+
+      function convertTemperature (degrees,unit) {
+        if (unit === 'C') {
+          const fahrenheit = (degrees * 9 / 5) + 32;
+          return fahrenheit;
+        } else if (unit === 'F') {
+          const celsius = (degrees - 32) * 5/9
+          return celsius;
+        }
+      }
+      console.log(convertTemperature(25, 'C'));
+      console.log(convertTemperature(86, 'F'));
+
+
+      function convertLength (length, from, to) {
+        const supportedUnits = [
+          'km', 'miles', 'ft'
+        ];
+
+        if (!supportedUnits.includes(from) || (!supportedUnits.includes(to))) {
+          return 'Unit is not supported. \nSelect only from "km", "miles", and "ft".';
+        }
+      
+        if (from === 'miles' && to === 'km') {
+          const milesToKm = length * 1.6;
+          return milesToKm;
+        } else if (from === 'km' && to === 'miles') {
+          const kmToMiles = length * 0.6;
+          return kmToMiles
+        } else if (from === 'miles' && to === 'ft') {
+          const milesToFeet = length * 5280;
+          return milesToFeet;
+        } else if (from === 'km' && to === 'ft') {
+          const kmToFeet = length * 3281;
+          return kmToFeet;
+        } else if (from === 'ft' && to === 'miles') {
+          const ftToMiles = length / 5280;
+          return ftToMiles;
+        } else if (from === 'ft' && to === 'km') {
+          const ftToKm = length * 0.0003048;
+          return ftToKm;
+        } else if (from === to) {
+          return length;
+        }
+
+      }
+      console.log(convertLength(50,'miles','km'));
+      console.log(convertLength(32,'km','miles'));
+      console.log(convertLength(50,'km','km'));
+      console.log(convertLength(32,'miles','miles'));
+      console.log(convertLength(2640,'ft','miles'));
+      console.log(convertLength(3280,'ft','km'));
+      console.log(convertLength(12,'ft','ft'));
+      console.log(convertLength(23,'cm', 'm'));
+      
+    </script>
+  </body>
+</html>
